@@ -1,11 +1,113 @@
-﻿<!DOCTYPE html>
-
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="pt-br">
 <head>
-    <meta charset="utf-8" />
-    <title></title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RotaLivre - Viagens</title>
+    <link rel="stylesheet" href="styles/viagens.css">
 </head>
 <body>
+    <header>
+        <a href="index.html" target="_self" rel="prev"> <img src="static/img/banner.png" alt="banner" id="topo"></a>
+        <nav class="menu">
+            <ul>
+                <li><a class="ativo" href="index.html">HOME</a></li>
+                <li><a href="viagens.html" target="_self" rel="next">VIAGENS</a></li>
+                <li><a href="dicas_de_viagem.html" target="_self" rel="next">DICAS</a></li>
+                <li><a href="contatos.html" target="_self" rel="next">CONTATOS</a></li>
+                <li><a href="sobre-mim.html" target="_self" rel="next">SOBRE MIM</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1 class="titulos">Explore o Espírito Santo</h1>
+    <p class="discurso">Para ler mais sobre os locais, clique sobre o nome de cada um.</p>
+    <div class="atalhos">
+        <a href="#convento">
+            <img src="static/img/destaques/convento.png" alt="Convento da Penha">
+            <p>Convento da Penha</p>
+        </a>
 
+        <a href="#farol">
+            <img src="static/img/destaques/farol.png" alt="Farol de Santa Luzia">
+            <p>Farol de Santa Luzia</p>
+        </a>
+
+        <a href="#moscoso">
+            <img src="static/img/destaques/parque.png" alt="Parque Moscoso">
+            <p>Parque Moscoso</p>
+        </a>
+        <a href="#thermas">
+            <img src="static/img/destaques/parque-aquatico.png" alt="Thermas">
+            <p>Thermas</p>
+        </a>
+    </div>
+    <section id="convento" class="lugar">
+        <a href="posts/post2.html"><h2>Convento da Penha</h2></a>
+        <img class="foto" src="static/img/destaques/convento.png" alt="Convento">
+
+        <p class="descricao">
+            Um dos pontos turísticos mais tradicionais do Espírito Santo.
+            Localizado no alto de um morro, oferece vista panorâmica incrível
+            e história que remonta ao século XVI.
+        </p>
+        <h3>📍 Localização</h3>
+        <a href="https://www.google.com/maps/place/Convento+da+Penha+-+Entrada/@-20.333108,-40.2929288,17.25z/data=!4m15!1m8!3m7!1s0xb81648d2ab294b:0x66dfd80cf5e235b2!2sConvento+da+Penha+-+Vila+Velha,+ES,+29100-041!3b1!8m2!3d-20.3340547!4d-40.2869167!16s%2Fg%2F1ymsyh_z1!3m5!1s0xb8178dafb5021b:0xe2f8b5b23f24acb7!8m2!3d-20.3312412!4d-40.2905133!16s%2Fg%2F11hyd7_s5f?entry=ttu&g_ep=EgoyMDI1MTExMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="external"><img class="mapa" src="static/img/mapa/map-convento.png" alt="Mapa do Convento"></a>
+        <h3>🚌 Como chegar</h3>
+        <ul class="lista">
+            <li>De ônibus: Linhas 630, 635, 302 e 301</li>
+            <li>De carro: Acesso pela Avenida Jerônimo Monteiro</li>
+            <li>Possui estacionamento no topo</li>
+        </ul>
+    </section>
+    <section id="farol" class="lugar">
+        <a href="posts/post3.html"><h2>Farol de Santa Luzia</h2></a>
+        <img class="foto" src="static/img/destaques/farol.png" alt="Farol">
+        <p class="descricao">
+            Um dos faróis mais antigos do Brasil, localizado em Vila Velha.
+            O lugar tem uma vista linda da baía de Vitória e é perfeito para fotos.
+        </p>
+        <h3>📍 Localização</h3>
+        <a href="https://www.google.com/maps/place/farol+santa+luzia/data=!4m2!3m1!1s0xb817ab83631c57:0xf2d8777238238fe1?sa=X&ved=1t:155783&ictx=111" target="_blank" rel="external"><img class="mapa" src="static/img/mapa/map-farol.png" alt="Mapa Farol"></a>
+        <h3>🚗 Como chegar</h3>
+        <ul class="lista">
+            <li>Acesso pela Praia da Costa</li>
+            <li>Estacionamento próximo</li>
+        </ul>
+    </section>
+    <section id="moscoso" class="lugar">
+        <a href="posts/post1.html"><h2>Parque Moscoso</h2></a>
+        <img class="foto" src="static/img/destaques/parque.png" alt="Parque Moscoso">
+        <p class="descricao">
+            Localizado no centro de Vitória, é um dos parques mais antigos da cidade,
+            com muito verde, lagos e espaço para caminhar.
+        </p>
+        <h3>📍 Localização</h3>
+        <a href="https://www.google.com/maps/place/Parque+Moscoso,+Vit%C3%B3ria+-+ES/@-20.3194202,-40.3469729,17z/data=!4m6!3m5!1s0xb83db1bee262bd:0xc7494a8abe907666!8m2!3d-20.3206188!4d-40.3426743!16s%2Fg%2F1ymwgt0gl?entry=ttu&g_ep=EgoyMDI1MTExMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="external"><img class="mapa" src="static/img/mapa/map-moscoso.png" alt="Mapa Moscoso"></a>
+        <h3>🚶 Como chegar</h3>
+        <ul class="lista">
+            <li>De ônibus: várias linhas que param no Centro</li>
+            <li>De carro: fácil acesso pelas vias centrais</li>
+        </ul>
+    </section>
+    <section id="thermas" class="lugar">
+        <a href="posts/post4.html"><h2>Themas Internacional - Espírito Santo</h2></a>
+        <img class="foto" src="static/img/destaques/parque-aquatico.png" alt="thermas">
+        <p class="descricao">
+            Um dos maiores parques aquáticos do Espírito Santo, ideal para famílias, grupos de amigos e quem busca um dia de lazer completo. O Thermas oferece piscinas de águas quentes, toboáguas, áreas infantis e muito espaço para descansar e aproveitar.
+        </p>
+        <h3>📍 Localização</h3>
+        <a href="https://www.google.com/maps/place/Thermas+Internacional+do+Esp%C3%ADrito+Santo/@-20.5348635,-40.4245506,14z/data=!4m10!1m2!2m1!1sthermas!3m6!1s0xb81639a99e0dd5:0x3412c71b7a5b1158!8m2!3d-20.5336089!4d-40.3893325!15sCgd0aGVybWFzWgkiB3RoZXJtYXOSAQp3YXRlcl9wYXJrmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJmTjE4MmNGQlJFQUWqATwQASoLIgd0aGVybWFzKAwyHhABIhqrB6el60myZXJSyrS5m749Va0L8GwvuwlggzILEAIiB3RoZXJtYXPgAQD6AQUIjgIQNw!16s%2Fg%2F1tk70rh7?entry=ttu&g_ep=EgoyMDI1MTExMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="external"><img src="static/img/mapa/map-thermas.png" alt="thermas"></a>
+        <h3>🚶 Como chegar</h3>
+        <ul class="lista">
+            <li>De Vitória ou Vila Velha: pegar ônibus intermunicipal sentido Guarapari (linhas Azulinhos ou Rodoviários) e descer no ponto próximo ao bairro Rio Grande. Caminhada curta até a entrada.</li>
+            <li>De Guarapari: linhas municipais que passam pela Rodovia do Sol até o bairro Rio Grande.</li>
+        </ul>
+    </section>
+    </div>
+    <footer>
+        <p>2025</p>
+        <p id="copyright">&copy Todos os direitos reservados.</p>
+        <a class="ativo" href="#topo" id="btn-retorno">VOLTAR AO TOPO</a>
+    </footer>
 </body>
 </html>

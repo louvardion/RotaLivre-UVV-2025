@@ -1,0 +1,199 @@
+/* cores: 
+    #ff8210 (laranja) 
+    #00447b ( azul escuro ) 
+    #6c6d6f ( Cinza escuro ) 
+    #ffbd55 (amarelo) 
+    #679ac1 (azul claro) 
+    #c0c0c0 ( cinza claro) 
+*/
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #679ac1;
+    color: white;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    top: 0;
+    z-index: 10;
+    text-decoration: none;
+    font-family: none;
+}
+
+.discurso {
+    background-color: #d4e3f4;
+    font-size: 20px;
+    border-radius: 20px;
+    text-align: center;
+    margin: 40px auto;
+    padding: 20px;
+    max-width: 800px;
+    display: block;
+    font-family: none;
+    
+}
+
+#homepage-banner {
+    height: auto;
+    width: auto;
+    overflow: hidden;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.menu a {
+    background: #ccc;
+    padding: 10px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+    .menu a.ativo {
+        background: orange;
+        color: white;
+    }
+
+.apresentacao {
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+@font-face {
+    font-family: "Dancing Script";
+    src: url('fonts/dancing-script.ttf') format('truetype'), url('fonts/dancing-script.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.titulos {
+    font-family: "Dancing Script";
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.atalhos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.atalhos a {
+    text-decoration: none;
+    text-align: center;
+    color: #333;
+}
+
+.atalhos img {
+    width: 220px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform .2s;
+}
+
+.atalhos img:hover {
+    transform: scale(1.05);
+}
+
+.lugar {
+    background: #d4e3f4;
+    margin: 40px auto;
+    padding: 20px;
+    max-width: 800px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #d4e3f4;
+    display: block;
+    text-decoration: none;
+}
+
+.lugar img {
+    width: 600px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+    .lugar h2 {
+        margin-top: 0;
+        padding: 20px 20px;
+        text-align: center;
+    }
+
+.foto {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+.descricao {
+    text-align: justify;
+    padding: 20px 20px;
+}
+.mapa {
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+ul {
+    margin-top: 10px;
+    padding: 10px 20px;
+}
+
+footer {
+    background-color: #6c6d6f;
+    color: white;
+    width: 100%;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: static;
+}
+
+
+#btn-retorno {
+    background: orange;
+    padding: 10px 25px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: none;
+}
+
+.btn:hover {
+    background-color: #003580; 
+}
+
+
